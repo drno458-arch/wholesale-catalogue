@@ -1,0 +1,451 @@
+[
+ {
+  "sku": "W-001",
+  "brand": "Rolex",
+  "name": "Rolex 17013 Oysterquartz Datejust, purple patina dial",
+  "set": "Watch only",
+  "year": 1980,
+  "cond": 7,
+  "price": 7800,
+  "qty": 1,
+  "notes": "Light marks on dial. Two-tone, fluted gold bezel and bracelet.",
+  "photos": [
+   "photos/w01.jpg"
+  ]
+ },
+ {
+  "sku": "W-002",
+  "brand": "Rolex",
+  "name": "Rolex 1680 Submariner Date",
+  "set": "Watch only",
+  "year": 1978,
+  "cond": 7,
+  "price": 14500,
+  "qty": 1,
+  "notes": "Tritium, early service hands. Stainless steel, Oyster bracelet.",
+  "photos": [
+   "photos/w02.jpg"
+  ]
+ },
+ {
+  "sku": "W-003",
+  "brand": "Omega",
+  "name": "Omega Specialities CK 859 Re-Edition, 511.12.39.21.99.002",
+  "set": "Full set",
+  "year": 2022,
+  "cond": 10,
+  "price": 7000,
+  "qty": 1,
+  "notes": "Solid silver (Ag925) sector dial, 39 mm steel case, hand-wound Co-Axial caliber 8926, numbered edition. Tan leather strap.",
+  "photos": [
+   "photos/w03.jpg"
+  ]
+ },
+ {
+  "sku": "W-004",
+  "brand": "Vacheron Constantin",
+  "name": "Vacheron Constantin 49002 Les Historiques Chronograph, 18k yellow gold",
+  "set": "Watch only",
+  "year": "1990s",
+  "cond": 8,
+  "price": 30000,
+  "qty": 1,
+  "notes": "On original Vacheron buckle. Automatic chronograph, white dial, brown leather strap.",
+  "photos": [
+   "photos/w04.jpg"
+  ]
+ },
+ {
+  "sku": "W-005",
+  "brand": "Rolex",
+  "name": "Rolex Datejust 16203, champagne dial",
+  "set": "Watch only",
+  "year": "Unknown",
+  "cond": 7,
+  "price": 7300,
+  "qty": 1,
+  "notes": "Two-tone, smooth gold bezel, Oyster bracelet.",
+  "photos": [
+   "photos/w05.jpg"
+  ]
+ },
+ {
+  "sku": "W-006",
+  "brand": "IWC",
+  "name": "IWC Portofino Chronograph IW378303, black dial",
+  "set": "Watch and card",
+  "year": "Unknown",
+  "cond": 9,
+  "price": 3750,
+  "qty": 1,
+  "notes": "Day and date. 41 mm steel case, black leather strap.",
+  "photos": [
+   "photos/w06.jpg",
+   "photos/w07.jpg"
+  ]
+ },
+ {
+  "sku": "W-007",
+  "brand": "Audemars Piguet",
+  "name": "Audemars Piguet Jules Audemars 15056BC, world dial",
+  "set": "Watch only",
+  "year": "Circa 2000",
+  "cond": 7,
+  "price": 12500,
+  "qty": 1,
+  "notes": "Rare world dial. Small seconds, luminous numerals, black leather strap.",
+  "photos": [
+   "photos/w08.jpg"
+  ]
+ },
+ {
+  "sku": "W-008",
+  "brand": "Rolex",
+  "name": "Rolex Day-Date 18238, diamond dial",
+  "set": "Watch only",
+  "year": "Unknown",
+  "cond": 7.5,
+  "price": 25000,
+  "qty": 1,
+  "notes": "21 links. Gold case, fluted bezel, President bracelet.",
+  "photos": [
+   "photos/w09.jpg"
+  ]
+ },
+ {
+  "sku": "W-009",
+  "brand": "Rolex",
+  "name": "Rolex Cellini 3807, silver dial",
+  "set": "Watch only",
+  "year": "Unknown",
+  "cond": 6,
+  "price": 4500,
+  "qty": 1,
+  "notes": "Light damage around the rim of the dial. White metal case, green lizard strap.",
+  "photos": [
+   "photos/w10.jpg"
+  ]
+ },
+ {
+  "sku": "W-010",
+  "brand": "Patek Philippe",
+  "name": "Patek Philippe Ellipse 3589/1, blue dial",
+  "set": "Watch only",
+  "year": "Unknown",
+  "cond": 8,
+  "price": 35000,
+  "qty": 1,
+  "notes": "Great condition. White metal case, woven mesh bracelet sized for a 7.5 inch wrist.",
+  "photos": [
+   "photos/w11.jpg"
+  ]
+ },
+ {
+  "sku": "W-011",
+  "brand": "Rolex",
+  "name": "Rolex Explorer II 1655 \"Steve McQueen\", black dial, orange GMT hand",
+  "set": "Watch only",
+  "year": 1973,
+  "cond": 8.5,
+  "price": 27000,
+  "qty": 1,
+  "notes": "Stainless steel, Oyster bracelet.",
+  "photos": [
+   "photos/w12.jpg"
+  ]
+ },
+ {
+  "sku": "W-012",
+  "brand": "Blancpain",
+  "name": "Blancpain Leman 2763-1130-71 triple calendar moonphase, black dial",
+  "set": "Watch only",
+  "year": "Circa 2000s",
+  "cond": 9,
+  "price": 6500,
+  "qty": 1,
+  "notes": "Stainless steel, steel bracelet.",
+  "photos": [
+   "photos/w13.jpg"
+  ]
+ },
+ {
+  "sku": "W-013",
+  "brand": "Blancpain",
+  "name": "Blancpain 4795 dress watch, 18k gold, small date, white dial",
+  "set": "Watch only",
+  "year": "Circa 1990s",
+  "cond": 8,
+  "price": 7200,
+  "qty": 1,
+  "notes": "Not on original buckle. Gold case, black leather strap.",
+  "photos": [
+   "photos/w14.jpg"
+  ]
+ },
+ {
+  "sku": "W-014",
+  "brand": "Piaget",
+  "name": "Piaget 9802D oval dress watch, champagne dial",
+  "set": "Watch only",
+  "year": "Circa 1970s",
+  "cond": 7,
+  "price": 7000,
+  "qty": 1,
+  "notes": "Light marking on dial. Gold case, black leather strap with gold fittings.",
+  "photos": [
+   "photos/w15.jpg"
+  ]
+ },
+ {
+  "sku": "W-015",
+  "brand": "Rolex",
+  "name": "Rolex GMT-Master II 16718, black dial",
+  "set": "Watch only",
+  "year": 1991,
+  "cond": 6.5,
+  "price": 36000,
+  "qty": 1,
+  "notes": "Bracelet has some stretch. Gold case, Jubilee bracelet, black bezel.",
+  "photos": [
+   "photos/w16.jpg"
+  ]
+ },
+ {
+  "sku": "W-016",
+  "brand": "Rolex",
+  "name": "Rolex Cellini 6311/9, diamond bezel, mother-of-pearl dial",
+  "set": "Full set",
+  "year": "Circa 2008",
+  "cond": 9,
+  "price": 19000,
+  "qty": 1,
+  "notes": "Photocopy of the card only. White metal case, diamond-set bezel and dial.",
+  "photos": [
+   "photos/w17.jpg"
+  ]
+ },
+ {
+  "sku": "W-017",
+  "brand": "Rolex",
+  "name": "Rolex Lady-Datejust 69178, diamond dial",
+  "set": "Watch only",
+  "year": "1980s",
+  "cond": 9,
+  "price": 15300,
+  "qty": 1,
+  "notes": "Quickset date. Gold case, fluted bezel, President bracelet.",
+  "photos": [
+   "photos/w18.jpg"
+  ]
+ },
+ {
+  "sku": "W-018",
+  "brand": "Rolex",
+  "name": "Rolex Oyster Perpetual 67193, ladies, white Roman dial",
+  "set": "Watch only",
+  "year": "Circa 1990s",
+  "cond": 8.5,
+  "price": 5600,
+  "qty": 1,
+  "notes": "Two-tone, fluted bezel, Jubilee bracelet.",
+  "photos": [
+   "photos/w19.jpg"
+  ]
+ },
+ {
+  "sku": "W-019",
+  "brand": "Rolex",
+  "name": "Rolex Oyster Perpetual 67193, ladies, white Roman dial",
+  "set": "Watch only",
+  "year": "Circa 1990s",
+  "cond": 8.5,
+  "price": 5200,
+  "qty": 1,
+  "notes": "Two-tone, fluted bezel, Oyster bracelet.",
+  "photos": [
+   "photos/w20.jpg"
+  ]
+ },
+ {
+  "sku": "W-020",
+  "brand": "Tudor",
+  "name": "Tudor Oysterdate Chronograph \"Monte Carlo\" 7159/0, grey dial",
+  "set": "Watch only",
+  "year": "Circa 1970s",
+  "cond": 7,
+  "price": 18000,
+  "qty": 1,
+  "notes": "Aftermarket seconds hand. Stainless steel, Oyster bracelet, tachymeter bezel.",
+  "photos": [
+   "photos/w21.jpg"
+  ]
+ },
+ {
+  "sku": "W-021",
+  "brand": "Patek Philippe",
+  "name": "Patek Philippe Calatrava 5196G, small seconds",
+  "set": "Watch only",
+  "year": "Circa 2010s",
+  "cond": 8,
+  "price": 26500,
+  "qty": 1,
+  "notes": "Original deployant buckle. White metal case, black leather strap.",
+  "photos": [
+   "photos/w22.jpg"
+  ]
+ },
+ {
+  "sku": "W-022",
+  "brand": "IWC",
+  "name": "IWC Portugieser IW5001 (ref. unconfirmed), black dial, small seconds",
+  "set": "Watch only",
+  "year": "Circa 2010s",
+  "cond": 9,
+  "price": 4700,
+  "qty": 1,
+  "notes": "Steel case, black leather strap.",
+  "photos": [
+   "photos/w23.jpg"
+  ]
+ },
+ {
+  "sku": "W-023",
+  "brand": "IWC",
+  "name": "IWC Portofino Automatic, black dial",
+  "set": "Watch only",
+  "year": "Circa 2010s",
+  "cond": 8,
+  "price": 3600,
+  "qty": 1,
+  "notes": "Light case wear. Steel case, mesh bracelet.",
+  "photos": [
+   "photos/w24.jpg"
+  ]
+ },
+ {
+  "sku": "W-024",
+  "brand": "Vacheron Constantin",
+  "name": "Vacheron Constantin dress watch, silver dial",
+  "set": "Watch and service papers",
+  "year": "Circa 1970s–80s",
+  "cond": 7,
+  "price": 4650,
+  "qty": 1,
+  "notes": "Light marking around the rim of the dial. Vacheron service papers. White gold case, black leather strap.",
+  "photos": [
+   "photos/w25.jpg"
+  ]
+ },
+ {
+  "sku": "W-025",
+  "brand": "Rolex",
+  "name": "Rolex Datejust 36 16013, champagne dial, two-tone",
+  "set": "Watch only",
+  "year": "Circa 1980s",
+  "cond": 7.5,
+  "price": 6600,
+  "qty": 1,
+  "notes": "Two-tone, fluted bezel, Jubilee bracelet.",
+  "photos": [
+   "photos/w26.jpg"
+  ]
+ },
+ {
+  "sku": "W-026",
+  "brand": "Audemars Piguet",
+  "name": "Audemars Piguet Royal Oak 14800BA, yellow gold, salmon dial",
+  "set": "Head only, with papers",
+  "year": 1993,
+  "cond": 8,
+  "price": 28000,
+  "qty": 1,
+  "notes": "Rare salmon dial. Head only (no bracelet), with Hong Kong retailer papers stamped 27 May 1993.",
+  "photos": [
+   "photos/w27.jpg"
+  ]
+ },
+ {
+  "sku": "W-027",
+  "brand": "Rolex",
+  "name": "Rolex Daytona Cosmograph 116509, white gold, blue dial",
+  "set": "Full set",
+  "year": 2021,
+  "cond": 8,
+  "price": 61000,
+  "qty": 1,
+  "notes": "New-style card. White gold case, Oyster bracelet.",
+  "photos": [
+   "photos/w28.jpg"
+  ]
+ },
+ {
+  "sku": "W-028",
+  "brand": "Omega",
+  "name": "Omega Speedmaster Date 3513.20.00, white dial",
+  "set": "Watch only",
+  "year": "Circa 2000s",
+  "cond": 7,
+  "price": 2900,
+  "qty": 1,
+  "notes": "Stainless steel, steel bracelet, red chronograph hand.",
+  "photos": [
+   "photos/w29.jpg"
+  ]
+ },
+ {
+  "sku": "W-029",
+  "brand": "Omega",
+  "name": "Omega Speedmaster Automatic 3511.80.00, blue dial",
+  "set": "Watch only",
+  "year": "Circa 1990s",
+  "cond": 7,
+  "price": 2800,
+  "qty": 1,
+  "notes": "Stainless steel, steel bracelet.",
+  "photos": [
+   "photos/w30.jpg"
+  ]
+ },
+ {
+  "sku": "W-030",
+  "brand": "Rolex",
+  "name": "Rolex Datejust 36 16233, champagne dial, two-tone",
+  "set": "Watch only",
+  "year": "Circa 1990s",
+  "cond": 8.5,
+  "price": 7600,
+  "qty": 1,
+  "notes": "Two-tone, fluted bezel, Jubilee bracelet.",
+  "photos": [
+   "photos/w31.jpg"
+  ]
+ },
+ {
+  "sku": "W-031",
+  "brand": "Rolex",
+  "name": "Rolex Oyster Perpetual 31 77080, black dial",
+  "set": "Watch only",
+  "year": "1999–2014",
+  "cond": 9,
+  "price": 5500,
+  "qty": 1,
+  "notes": "Stainless steel, smooth bezel, Oyster bracelet.",
+  "photos": [
+   "photos/w32.jpg"
+  ]
+ },
+ {
+  "sku": "W-032",
+  "brand": "Cartier",
+  "name": "Cartier Diabolo Chronograph 1400, gold, cream dial",
+  "set": "Watch only",
+  "year": "Circa 1990s",
+  "cond": 7.5,
+  "price": 8500,
+  "qty": 1,
+  "notes": "Plated deployant. Gold case, black leather strap, gold sub-dials.",
+  "photos": [
+   "photos/w33.jpg"
+  ]
+ }
+]

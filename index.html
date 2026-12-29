@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wholesale stock catalogue</title>
+<meta name="claude:search" content="A searchable, sortable wholesale stock catalogue table. Each row lists an item with its set, approximate year, condition out of 10, price in AUD and HKD, quantity, a photo thumbnail that enlarges on click, and notes. Viewers can filter by text, set and condition, and sort any column. Also known as a price list or inventory sheet.">
+<style>
+:root{
+  /* layout: header, filter bar, full-width table that becomes cards on phones */
+  --bg:#f6f6f3; --panel:#ffffff; --ink:#1d2321; --muted:#667069; --line:#dcdfd8; --accent:#1f5f4a;
+  --good:#1f7a4d; --ok:#9a6b00; --bad:#b03a2e;
+  --display:'Fraunces',Georgia,serif; --body:'IBM Plex Sans',system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#141917; --panel:#1b221f; --ink:#e8ece9; --muted:#97a39c; --line:#2c3632; --accent:#6fc2a2;
+  --good:#6fcf9c; --ok:#e0b24a; --bad:#e8857a; color-scheme:dark;}}
+:root[data-theme="dark"]{
+  --bg:#141917; --panel:#1b221f; --ink:#e8ece9; --muted:#97a39c; --line:#2c3632; --accent:#6fc2a2;
+  --good:#6fcf9c; --ok:#e0b24a; --bad:#e8857a; color-scheme:dark;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 var(--body)}
+.wrap{max-width:1100px;margin:0 auto;padding:28px 16px 48px}
+.brand{display:flex;align-items:center;gap:14px;margin:0 0 6px}
+.brand img{width:60px;height:60px;flex:none}
+h1{font:600 30px/1.1 var(--display);margin:0;text-wrap:balance}
+.sub{color:var(--muted);margin:0 0 20px}
+.bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px}
+.bar input,.bar select{font:inherit;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:8px 10px;min-width:0}
+.bar input{flex:1 1 220px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.meta{color:var(--muted);font-size:13px;margin:0 0 8px}
+.tbl{overflow-x:auto;background:var(--panel);border:1px solid var(--line);border-radius:8px}
+table{border-collapse:collapse;width:100%;min-width:940px}
+th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+th{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);cursor:pointer;user-select:none;white-space:nowrap;background:var(--panel);position:sticky;top:0}
+th[aria-sort="ascending"]::after{content:" ▲"}
+th[aria-sort="descending"]::after{content:" ▼"}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.name{font-weight:600}
+.sku{color:var(--muted);font-size:12px;font-variant-numeric:tabular-nums}
+.cond{display:inline-block;min-width:44px;text-align:center;padding:2px 8px;border-radius:99px;font-weight:600;font-size:13px;border:1px solid currentColor;font-variant-numeric:tabular-nums}
+.c-good{color:var(--good)}.c-ok{color:var(--ok)}.c-bad{color:var(--bad)}
+.note{color:var(--muted);font-size:13px}
+.empty{padding:28px;text-align:center;color:var(--muted)}
+.sold{opacity:.55}
+.ph{width:64px;height:64px;border-radius:6px;border:1px solid var(--line);background:var(--bg);display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:11px;text-align:center;padding:0;overflow:hidden}
+button.ph{cursor:zoom-in}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.8);display:none;align-items:center;justify-content:center;padding:16px;z-index:10;cursor:zoom-out}
+#lb.on{display:flex}
+#lbc{max-height:100%;overflow-y:auto;display:flex;flex-direction:column;gap:12px;align-items:center}
+#lb img{max-width:100%;max-height:92vh;border-radius:8px}
+@media(max-width:720px){
+  table{min-width:0}
+  thead{display:none}
+  table,tbody{display:block;width:100%}
+  tr{display:grid;grid-template-columns:72px 1fr;gap:4px 12px;padding:12px;border-bottom:1px solid var(--line)}
+  tr:last-child{border-bottom:0}
+  td{display:block;padding:0;border:0;text-align:left}
+  td.cp{grid-row:1 / span 6}
+  td.cn{grid-column:2}
+  td[data-l]{grid-column:2;display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+  td[data-l]::before{content:attr(data-l);color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.05em;flex:none}
+  td.num{text-align:right}
+  td.note{grid-column:1 / -1;margin-top:4px}
+  td.empty{grid-column:1 / -1}
+}
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="wrap">
+  <div class="brand"><img src="logo.png" alt="Logo" width="60" height="60"><h1 id="title">Wholesale stock catalogue</h1></div>
+  <p class="sub" id="sub"></p>
+  <div class="bar">
+    <input id="q" type="search" placeholder="Search brand, model, notes" aria-label="Search">
+    <select id="set" aria-label="Filter by brand"><option value="">All brands</option></select>
+    <select id="min" aria-label="Minimum condition">
+      <option value="0">Any condition</option><option value="9">9+ / 10</option><option value="8">8+ / 10</option><option value="7">7+ / 10</option><option value="5">5+ / 10</option>
+    </select>
+  </div>
+  <p class="meta" id="count"></p>
+  <div class="tbl"><table>
+    <thead><tr id="head"></tr></thead>
+    <tbody id="body"></tbody>
+  </table></div>
+</div>
+
+<div id="lb"><div id="lbc"></div></div>
+<!-- DATA (each item may have "photo":"photos/SKU.jpg"): edit rows here. Sample rows are placeholders until real stock is supplied. -->
+<script id="data" type="application/json">
+{
+ "title":"Wholesale stock catalogue",
+ "updated":"2026-12-28",
+ "hkdPerAud":5.1041,
+ "rateDate":"2026-12-28",
+ "contact":"Prices are per unit, wholesale, excluding delivery. Ask for bulk rates."
+}
+</script>
+<script>
+const D=JSON.parse(document.getElementById('data').textContent);
+fetch('items.json').then(r=>r.json()).then(items=>{D.items=items;start()});
+function start(){
+const cols=[
+ {k:'photo',l:'Photo',ns:1},{k:'name',l:'Item'},{k:'set',l:'Set'},{k:'year',l:'Year (approx.)',n:1},
+ {k:'cond',l:'Condition',n:1},{k:'price',l:'Price (AUD)',n:1},{k:'hkd',l:'Price (HKD)',n:1},{k:'qty',l:'Qty',n:1},{k:'notes',l:'Notes'}];
+let sortK='name',dir=1;
+const $=id=>document.getElementById(id);
+document.title=D.title;$('title').textContent=D.title;
+D.items.forEach(i=>i.hkd=i.price==null?null:i.price*D.hkdPerAud);
+$('sub').textContent=`Updated ${D.updated}. HKD shown at 1 AUD = ${D.hkdPerAud} HKD (rate as of ${D.rateDate}). ${D.contact||''}`;
+[...new Set(D.items.map(i=>i.brand))].sort().forEach(s=>{const o=document.createElement('option');o.value=o.textContent=s;$('set').append(o)});
+const head=$('head');
+cols.forEach(c=>{const th=document.createElement('th');th.textContent=c.l;if(c.n)th.className='num';th.tabIndex=0;th.dataset.k=c.k;
+ const go=()=>{if(c.ns)return;if(sortK===c.k)dir=-dir;else{sortK=c.k;dir=1}render()};
+ th.onclick=go;th.onkeydown=e=>{if(e.key==='Enter')go()};head.append(th)});
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const cls=c=>c>=8?'c-good':c>=6?'c-ok':'c-bad';
+function render(){
+ const q=$('q').value.toLowerCase(),s=$('set').value,m=+$('min').value;
+ let r=D.items.filter(i=>(!s||i.brand===s)&&i.cond>=m&&(!q||[i.brand,i.name,i.set,i.notes,i.sku].join(' ').toLowerCase().includes(q)));
+ r.sort((a,b)=>{const x=a[sortK],y=b[sortK];if(x==null&&y==null)return 0;if(x==null)return 1;if(y==null)return -1;return (typeof x==='number'?x-y:String(x).localeCompare(String(y)))*dir});
+ [...head.children].forEach(th=>th.setAttribute('aria-sort',th.dataset.k===sortK?(dir>0?'ascending':'descending'):'none'));
+ $('count').textContent=`${r.length} of ${D.items.length} items`;
+ $('body').innerHTML=r.length?r.map(i=>`<tr class="${i.qty===0?'sold':''}">
+  <td class="cp">${i.photos&&i.photos.length?`<button class="ph" data-sku="${esc(i.sku)}" aria-label="Enlarge photos of ${esc(i.name)}"><img src="${esc(i.photos[0].replace('.jpg','-t.jpg'))}" alt="${esc(i.name)}" loading="lazy"></button>`:'<div class="ph">No photo</div>'}</td>
+  <td class="cn"><div class="name">${esc(i.name)}</div><div class="sku">${esc(i.sku)}</div></td>
+  <td data-l="Set">${esc(i.set)||'—'}</td><td class="num" data-l="Year">${esc(i.year)||'—'}</td>
+  <td class="num" data-l="Condition">${i.cond==null?'—':`<span class="cond ${cls(i.cond)}">${i.cond}/10</span>`}</td>
+  <td class="num" data-l="Price AUD">${i.price==null?'—':'A$'+i.price.toLocaleString('en-AU',{maximumFractionDigits:0})}</td>
+  <td class="num" data-l="Price HKD">${i.hkd==null?'—':'HK$'+i.hkd.toLocaleString('en-AU',{maximumFractionDigits:0})}</td>
+  <td class="num" data-l="Qty">${i.qty==null?'—':(i.qty||'Sold out')}</td>
+  <td class="note">${esc(i.notes)}</td></tr>`).join(''):'<tr><td colspan="9" class="empty">No items match.</td></tr>';
+}
+$('body').addEventListener('click',e=>{const b=e.target.closest('button.ph');if(!b)return;const it=D.items.find(x=>x.sku===b.dataset.sku);$('lbc').innerHTML=it.photos.map(p=>`<img src="${esc(p)}" alt="${esc(it.name)}">`).join('');$('lb').classList.add('on')});
+$('lb').onclick=()=>$('lb').classList.remove('on');
+addEventListener('keydown',e=>{if(e.key==='Escape')$('lb').classList.remove('on')});
+['q','set','min'].forEach(id=>$(id).addEventListener('input',render));
+render();}
+</script>
+</body>
+</html>
